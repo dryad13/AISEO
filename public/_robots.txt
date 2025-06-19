@@ -1,0 +1,11 @@
+
+User-agent: *
+Allow: /
+
+# Disallow authentication pages
+Disallow: /login
+Disallow: /signup
+Disallow: /reset-password
+
+# Sitemap
+Sitemap: https://app.DeepRankAI.com/sitemap.xml
